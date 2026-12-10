@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ProtosSystems/.github/main/profile/protos-lockup-white.svg">
-  <img src="https://raw.githubusercontent.com/ProtosSystems/.github/main/profile/protos-lockup-dark.svg" alt="Protos Systems" width="240">
-</picture>
+<img src="https://raw.githubusercontent.com/ProtosSystems/.github/main/profile/protos-lockup-on-navy.svg" alt="Protos Systems" width="260">
 
 ## Protos Systems builds [Arche](https://arche.fi)
 
