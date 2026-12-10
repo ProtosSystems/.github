@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/ProtosSystems/.github/main/profile/protos-lockup-on-navy.svg" alt="Protos Systems" width="260">
+<img src="https://raw.githubusercontent.com/ProtosSystems/.github/main/profile/protos-lockup-white.svg" alt="Protos Systems" width="240">
 
 ## Protos Systems builds [Arche](https://arche.fi)
 
